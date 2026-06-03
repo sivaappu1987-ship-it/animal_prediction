@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimalVision AI</title>
+    <meta name="description" content="AI powered animal image classification system using Deep Learning.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-paw"></i> AnimalVision AI</h1>
+            <p>10-Animal Image Classification System powered by Deep Learning</p>
+        </header>
+
+        <main>
+            <div class="upload-section glass-panel">
+                <h2>Upload an Image</h2>
+                <div class="drop-zone" id="drop-zone">
+                    <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+                    <span class="drop-zone__prompt">Drag & Drop an image here or click to browse</span>
+                    <input type="file" name="file" id="file-input" class="drop-zone__input" accept="image/*">
+                </div>
+                
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing image...</p>
+                </div>
+            </div>
+
+            <div id="result-section" class="result-section glass-panel hidden">
+                <h2>Prediction Result</h2>
+                <div class="result-content">
+                    <div class="image-preview-container">
+                        <img id="image-preview" src="" alt="Uploaded animal">
+                    </div>
+                    <div class="predictions-container">
+                        <h3 id="top-prediction-name">Animal Name</h3>
+                        <p class="confidence-label">Confidence: <span id="top-prediction-conf">0%</span></p>
+                        
+                        <div class="other-predictions" id="predictions-list">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="supported-animals glass-panel">
+                <h3>Supported Animals</h3>
+                <div class="animal-badges">
+                    <span class="badge">Dog</span>
+                    <span class="badge">Cat</span>
+                    <span class="badge">Horse</span>
+                    <span class="badge">Elephant</span>
+                    <span class="badge">Butterfly</span>
+                    <span class="badge">Chicken</span>
+                    <span class="badge">Cow</span>
+                    <span class="badge">Sheep</span>
+                    <span class="badge">Spider</span>
+                    <span class="badge">Squirrel</span>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 AnimalVision AI. Built with TensorFlow & Flask.</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
